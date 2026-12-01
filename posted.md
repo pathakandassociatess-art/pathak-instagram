@@ -2,6 +2,7 @@
 
 | Date | Case | Citation | Status |
 |---|---|---|---|
+| 2026-12-01 | Bibol Toppo v. State of Odisha: SC quashes tribal land acquisition for Dalmia Cement mine, prior Gram Sabha consent mandatory (S.41(3) RFCTLARR Act) | 2026 INSC 1244, SC, 18 Nov 2026 (Justices Dipankar Datta & Satish Chandra Sharma) | Scheduled 7:00 PM IST |
 | 2026-11-30 | Front-of-pack food warning labels: SC directs separate hexagon warnings for high fat/sugar/salt, FSSAI ~4 months (3S and Our Health Society v. Union of India) | SC, 26 Nov 2026 (Justices J.B. Pardiwala & K. Vinod Chandran) | Scheduled 7:00 PM IST |
 | 2026-11-29 | "Make your own film": SC (CJI-led bench) declines urgent listing of plea against Ramayana film starring Ranbir Kapoor | SC, 27 Nov 2026 (CJI Surya Kant, Bagchi & Mohana JJ.) | Scheduled 7:00 PM IST |
 | 2026-11-28 | Anand Mohan remission quashed: SC strikes down Bihar's 2023 prison-manual amendment, orders surrender; widow of IAS G. Krishnaiah must be heard | SC, 26 Nov 2026 (Justices Dipankar Datta & Sheel Nagu) | Scheduled 7:00 PM IST |
