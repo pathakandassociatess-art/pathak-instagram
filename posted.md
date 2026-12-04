@@ -2,6 +2,7 @@
 
 | Date | Case | Citation | Status |
 |---|---|---|---|
+| 2026-12-04 | Dharavi redevelopment: SC dismisses Seclink Technologies' appeal, upholds Adani Properties' ₹5,069 crore tender award | SC, 4 Dec 2026 (Justices M.M. Sundresh & P.B. Varale) | Scheduled 7:00 PM IST |
 | 2026-12-03 | "You have come to the wrong forum": SC dismisses Ashwini Upadhyay PIL seeking central law against black magic, witchcraft & human sacrifice | SC, 1 Dec 2026 (Justices B.V. Nagarathna, R. Mahadevan & D.K. Upadhyay) | Scheduled 7:00 PM IST |
 | 2026-12-02 | DGP appointments: SC bars States from sending combined Level 16/15 lists to UPSC; Odisha DGP process reset to 14 May (Prakash Singh safeguards) | SC, 1 Dec 2026 (CJI Surya Kant, Bagchi & Mohana JJ.) | Scheduled 7:00 PM IST |
 | 2026-12-01 | Bibol Toppo v. State of Odisha: SC quashes tribal land acquisition for Dalmia Cement mine, prior Gram Sabha consent mandatory (S.41(3) RFCTLARR Act) | 2026 INSC 1244, SC, 18 Nov 2026 (Justices Dipankar Datta & Satish Chandra Sharma) | Scheduled 7:00 PM IST |
