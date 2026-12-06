@@ -2,6 +2,7 @@
 
 | Date | Case | Citation | Status |
 |---|---|---|---|
+| 2026-12-06 | Article 32 "no shortcut method": SC dismisses matrimonial writ with ₹10,000 costs, to screen similar pending petitions in Saturday sittings | SC, 1 Dec 2026 (Justices B.V. Nagarathna & D.K. Upadhyaya) | Scheduled 7:00 PM IST |
 | 2026-12-05 | NEET-UG 2026: SC refuses to lower qualifying percentile for vacant MBBS seats ("For undergraduates, we can't do") | SC, 4 Dec 2026 (Justices P.S. Narasimha & Alok Aradhe) | Scheduled 7:00 PM IST |
 | 2026-12-04 | Dharavi redevelopment: SC dismisses Seclink Technologies' appeal, upholds Adani Properties' ₹5,069 crore tender award | SC, 4 Dec 2026 (Justices M.M. Sundresh & P.B. Varale) | Scheduled 7:00 PM IST |
 | 2026-12-03 | "You have come to the wrong forum": SC dismisses Ashwini Upadhyay PIL seeking central law against black magic, witchcraft & human sacrifice | SC, 1 Dec 2026 (Justices B.V. Nagarathna, R. Mahadevan & D.K. Upadhyay) | Scheduled 7:00 PM IST |
