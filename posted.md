@@ -2,6 +2,7 @@
 
 | Date | Case | Citation | Status |
 |---|---|---|---|
+| 2026-12-07 | "Belittles the high esteem": SC declines to interfere with P&H HC ban on Salman Khan's "Madirapan" song (Maatrubhumi); plea withdrawn | SC, 7 Dec 2026 (Justices Prashant Kumar Misra & Shree Chandrashekhar, as reported); P&H HC order 4 Dec 2026 | Scheduled 7:00 PM IST |
 | 2026-12-06 | Article 32 "no shortcut method": SC dismisses matrimonial writ with ₹10,000 costs, to screen similar pending petitions in Saturday sittings | SC, 1 Dec 2026 (Justices B.V. Nagarathna & D.K. Upadhyaya) | Scheduled 7:00 PM IST |
 | 2026-12-05 | NEET-UG 2026: SC refuses to lower qualifying percentile for vacant MBBS seats ("For undergraduates, we can't do") | SC, 4 Dec 2026 (Justices P.S. Narasimha & Alok Aradhe) | Scheduled 7:00 PM IST |
 | 2026-12-04 | Dharavi redevelopment: SC dismisses Seclink Technologies' appeal, upholds Adani Properties' ₹5,069 crore tender award | SC, 4 Dec 2026 (Justices M.M. Sundresh & P.B. Varale) | Scheduled 7:00 PM IST |
