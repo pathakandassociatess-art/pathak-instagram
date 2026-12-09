@@ -2,6 +2,7 @@
 
 | Date | Case | Citation | Status |
 |---|---|---|---|
+| 2026-12-09 | Challenge to 2023 CEC/EC appointment law: SC Constitution Bench rejects recall pleas against 23 Sept reference order, merits hearing from 19 Jan 2027 | SC, 8 Dec 2026 (Justices Sundresh, Misra, Varale, Bishnoi & Upadhyaya, as reported) | Scheduled 7:00 PM IST |
 | 2026-12-08 | "Misused and abused": SC flags plight of pilgrims at Shri Banke Bihari Temple, Vrindavan; temple committee given one week to respond | SC, 8 Dec 2026 (bench led by CJI Surya Kant, as reported) | Scheduled 7:00 PM IST |
 | 2026-12-07 | "Belittles the high esteem": SC declines to interfere with P&H HC ban on Salman Khan's "Madirapan" song (Maatrubhumi); plea withdrawn | SC, 7 Dec 2026 (Justices Prashant Kumar Misra & Shree Chandrashekhar, as reported); P&H HC order 4 Dec 2026 | Scheduled 7:00 PM IST |
 | 2026-12-06 | Article 32 "no shortcut method": SC dismisses matrimonial writ with ₹10,000 costs, to screen similar pending petitions in Saturday sittings | SC, 1 Dec 2026 (Justices B.V. Nagarathna & D.K. Upadhyaya) | Scheduled 7:00 PM IST |
