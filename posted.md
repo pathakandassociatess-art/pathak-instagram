@@ -2,6 +2,7 @@
 
 | Date | Case | Citation | Status |
 |---|---|---|---|
+| 2026-12-12 | "Temporary status cannot justify indefinite exploitation": SC orders regularisation of decades-long daily-wage Hamals of Gujarat Secondary & Higher Secondary Education Board (Popatbhai Kanabhai Makwana v. Secretary, Education Dept., Gujarat) | SC, 10 Dec 2026 (Justices Prashant Kumar Mishra & Shree Chandrashekhar, as reported) | Scheduled 7:00 PM IST |
 | 2026-12-11 | KG basin gas migration: SC records Reliance–Centre mediated settlement (CJI: "power and magic of mediation"), urges corporations to set up mediation cells | SC, 11 Dec 2026 (CJI Surya Kant, Bagchi & Mohana JJ., as reported) | Scheduled 7:00 PM IST |
 | 2026-12-10 | Vijaypur bypoll: SC upholds voiding of Congress MLA Mukesh Malhotra's win over non-disclosure of criminal cases; every conviction must be disclosed in Form 26; runner-up Ramniwas Rawat declared elected | SC, 9 Dec 2026 (Justices J.B. Pardiwala & K. Vinod Chandran, as reported) | Scheduled 7:00 PM IST |
 | 2026-12-09 | Challenge to 2023 CEC/EC appointment law: SC Constitution Bench rejects recall pleas against 23 Sept reference order, merits hearing from 19 Jan 2027 | SC, 8 Dec 2026 (Justices Sundresh, Misra, Varale, Bishnoi & Upadhyaya, as reported) | Scheduled 7:00 PM IST |
