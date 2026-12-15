@@ -2,6 +2,7 @@
 
 | Date | Case | Citation | Status |
 |---|---|---|---|
+| 2026-12-15 | "A mother does not become disqualified": Patna HC holds remarriage alone is no ground to deny a mother custody; dismisses paternal grandfather's appeal for custody/guardianship of 12-year-old girl (names withheld) | HC – Patna High Court, order dated 5 Nov 2026 (Justices Prabhat Kumar Singh & Rana Vikram Singh, as reported 14-15 Dec 2026) | Scheduled 9:30 PM IST |
 | 2026-12-15 | "Comes only from the pen": SC rejects Kerala Congress (KPCC) apology over X post targeting CJI Surya Kant; "We will not allow anybody to undermine the dignity of this court"; next hearing 20 Jan | SC, 15 Dec 2026 (Justices Aravind Kumar & Vipul M. Pancholi, as reported) | Scheduled 7:00 PM IST |
 | 2026-12-14 | "Show restraint and maturity": Calcutta HC to TMC MP Abhishek Banerjee in suo motu criminal contempt case over remarks on judiciary ("Nobody is above the law"); next hearing 18 Jan 2027 | HC – Calcutta High Court, 14 Dec 2026 (Division Bench led by CJ Ravindra V. Ghuge, as reported) | Scheduled 9:30 PM IST |
 | 2026-12-14 | Home loan subvention fraud: SC slams CBI's selective probe (only lower bank officials charged), moots ex-judge oversight, custodial interrogation of senior officials; amicus screening of pleas | SC, 14 Dec 2026 (bench led by CJI Surya Kant, as reported) | Scheduled 7:00 PM IST |
