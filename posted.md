@@ -2,6 +2,7 @@
 
 | Date | Case | Citation | Status |
 |---|---|---|---|
+| 2026-12-17 | "Shocked and surprised": Allahabad HC on ₹700/month (₹23/day) interim maintenance fixed by Basti Family Court with no reasons; wife's appeal admitted, judge assures reasoned orders (names not reported) | HC – Allahabad High Court, 9 Dec 2026 (Justices Prakash Padia & Indrajeet Shukla, as reported 16 Dec 2026) | Scheduled 9:30 PM IST |
 | 2026-12-17 | "Not even for a day": SC (CJI Surya Kant) bars Pune Family Court judge from custody case over "pious duties" remarks against mother; "nasty order"; Bombay HC to assign another officer | SC, 16 Dec 2026 (CJI Surya Kant, Bagchi & Mohana JJ., as reported) | Scheduled 7:00 PM IST |
 | 2026-12-16 | "Must be under CCTV coverage": Allahabad HC says even makeshift thanas need CCTV; frees Jhansi man, orders UP to pay ₹25,000 per day for illegal detention (Mohammed Rizwan @ Lallan v. State of U.P.) | HC – Allahabad High Court, 2026:AHC:247192-DB, 3 Dec 2026 (Justices Atul Sreedharan & Achal Sachdev) | Scheduled 9:30 PM IST |
 | 2026-12-16 | "No mercy": SC rejects apology of Bihar judicial magistrate who ordered arrest despite SC anticipatory bail; ACR to note episode, order reserved | SC, 14 Dec 2026 (Justices J.B. Pardiwala & K. Vinod Chandran, as reported) | Scheduled 7:00 PM IST |
