@@ -2,6 +2,7 @@
 
 | Date | Case | Citation | Status |
 |---|---|---|---|
+| 2026-12-18 | "22 years is not enough?": Madras HC orders 200+ houses on disputed 6+ acre Kolathur (Chennai) land vacated by 4 Jan 2027 to execute civil decree; Police Commissioner to monitor personally; CRPF/Article 356 (President's Rule) oral remarks on 17 Dec | HC – Madras High Court, 18 Dec 2026 (Justice V. Lakshminarayanan, as reported) | Scheduled 9:30 PM IST |
 | 2026-12-18 | Ganga floodplains: SC bans all construction in active, 25-year and 100-year zones of Ganga & tributaries; illegal structures to be removed, 11 basin states to demarcate, satellite surveillance (challenge to Ganga Authorities (Second Amendment) Order, 2026) | SC, 16 Dec 2026 (Justices J.B. Pardiwala & K.V. Viswanathan, as reported 16-17 Dec 2026) | Scheduled 7:00 PM IST |
 | 2026-12-17 | "Shocked and surprised": Allahabad HC on ₹700/month (₹23/day) interim maintenance fixed by Basti Family Court with no reasons; wife's appeal admitted, judge assures reasoned orders (names not reported) | HC – Allahabad High Court, 9 Dec 2026 (Justices Prakash Padia & Indrajeet Shukla, as reported 16 Dec 2026) | Scheduled 9:30 PM IST |
 | 2026-12-17 | "Not even for a day": SC (CJI Surya Kant) bars Pune Family Court judge from custody case over "pious duties" remarks against mother; "nasty order"; Bombay HC to assign another officer | SC, 16 Dec 2026 (CJI Surya Kant, Bagchi & Mohana JJ., as reported) | Scheduled 7:00 PM IST |
