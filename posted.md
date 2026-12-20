@@ -2,6 +2,7 @@
 
 | Date | Case | Citation | Status |
 |---|---|---|---|
+| 2026-12-20 | Sambhal Shahi Jama Masjid survey: SC refuses to interfere with ex parte Advocate Commissioner survey order of 19 Nov 2024; report to face objections in trial court; Places of Worship Act maintainability left to trial court | SC, 18 Dec 2026 (Justices P.S. Narasimha & Alok Aradhe, as reported) | Scheduled 7:00 PM IST |
 | 2026-12-19 | "No restriction" on photographing or filming a police station or officers who misbehave with the public: Karnataka HC quashes Section 353 IPC case against Bengaluru man who tried to record inspector over seized scooter (Pradeep V. Roopreja v. State of Karnataka) | HC – Karnataka High Court, 8 Dec 2026 (Justice V. Srishananda, as reported 18-19 Dec 2026) | Scheduled 9:30 PM IST |
 | 2026-12-19 | No full toll on broken roads: SC dismisses NHAI appeal, upholds J&K and Ladakh HC cut of toll to 20% at Lakhanpur & Bann plazas on incomplete NH-44 (NHAI v. Sugandha Sawhney); "NHAI must function like a State" | SC, 18 Dec 2026 (Justices Ujjal Bhuyan & Atul S. Chandurkar, as reported) | Scheduled 7:00 PM IST |
 | 2026-12-18 | "22 years is not enough?": Madras HC orders 200+ houses on disputed 6+ acre Kolathur (Chennai) land vacated by 4 Jan 2027 to execute civil decree; Police Commissioner to monitor personally; CRPF/Article 356 (President's Rule) oral remarks on 17 Dec | HC – Madras High Court, 18 Dec 2026 (Justice V. Lakshminarayanan, as reported) | Scheduled 9:30 PM IST |
