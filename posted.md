@@ -2,6 +2,7 @@
 
 | Date | Case | Citation | Status |
 |---|---|---|---|
+| 2026-12-23 | Kopardi gang rape-murder (2016): Bombay HC commutes death sentences of two convicts to 30 years without ordinary remission; "sentencing cannot be guided solely by public outrage" | HC – Bombay High Court, 22 Dec 2026 (Justices Bharati Dangre & Ashish Chavan, as reported) | Scheduled 7:00 PM IST |
 | 2026-12-22 | "We are living in a democracy, not a police state": Gujarat HC questions State over demolition of two petitioners' homes after allegedly one-day notice; police inspector's role queried; next date 24 Dec (names not reported) | HC – Gujarat High Court, 22 Dec 2026 (Justice Nikhil S. Kariel, as reported) | Scheduled 7:00 PM IST |
 | 2026-12-21 | "The police borrowed 14 days' time": Allahabad HC orders entire staff of Powayan police station (Shahjahanpur, UP) replaced over 14-day delay in acting on a 112 emergency call; SP to inquire, ACS (Home) to file affidavit on 112 protocol; next date 7 Jan 2027 (Puran Lal v. State of U.P.) | HC – Allahabad High Court, Dec 2026 (Justices Ajit Kumar & Garima Prashad, as reported 20 Dec 2026) | Scheduled 9:30 PM IST |
 | 2026-12-21 | "Make him an SC judge": SC raps UP trial judge for very long sentencing order within 24 hours while accused (Saddam) stayed jailed despite SC bail; sentence suspended 3 Dec; trial record and report called (Saddam v. State of U.P.) | SC, 14 Dec 2026 (Justices J.B. Pardiwala & K. Vinod Chandran, as reported) | Scheduled 7:00 PM IST |
