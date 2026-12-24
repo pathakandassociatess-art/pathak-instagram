@@ -2,6 +2,7 @@
 
 | Date | Case | Citation | Status |
 |---|---|---|---|
+| 2026-12-24 | "Nothing can be more arbitrary": Madras HC (Madurai Bench) strikes down BC/MBC entries for several Christian communities in TN 2016 Act for public employment; no quantifiable data; existing appointments protected (G. Kodeeswaran v. State of Tamil Nadu) | HC – Madras High Court (Madurai Bench), WP(MD) 32363/2026, 22 Dec 2026 (Justices G.R. Swaminathan & M.D. Sumathi, as reported) | Scheduled 7:00 PM IST |
 | 2026-12-23 | Kopardi gang rape-murder (2016): Bombay HC commutes death sentences of two convicts to 30 years without ordinary remission; "sentencing cannot be guided solely by public outrage" | HC – Bombay High Court, 22 Dec 2026 (Justices Bharati Dangre & Ashish Chavan, as reported) | Scheduled 7:00 PM IST |
 | 2026-12-22 | "We are living in a democracy, not a police state": Gujarat HC questions State over demolition of two petitioners' homes after allegedly one-day notice; police inspector's role queried; next date 24 Dec (names not reported) | HC – Gujarat High Court, 22 Dec 2026 (Justice Nikhil S. Kariel, as reported) | Scheduled 7:00 PM IST |
 | 2026-12-21 | "The police borrowed 14 days' time": Allahabad HC orders entire staff of Powayan police station (Shahjahanpur, UP) replaced over 14-day delay in acting on a 112 emergency call; SP to inquire, ACS (Home) to file affidavit on 112 protocol; next date 7 Jan 2027 (Puran Lal v. State of U.P.) | HC – Allahabad High Court, Dec 2026 (Justices Ajit Kumar & Garima Prashad, as reported 20 Dec 2026) | Scheduled 9:30 PM IST |
