@@ -2,6 +2,7 @@
 
 | Date | Case | Citation | Status |
 |---|---|---|---|
+| 2026-12-28 | Vantara: SC forms 9-member Special Commission of Inquiry led by Justice Jasti Chelameswar to probe animal acquisitions/welfare after 15 Sept 2025; earlier SIT matters not reopened (Karanartham Viramah Foundation v. Union of India) | SC, 18 Dec 2026 (Justices P.K. Mishra, Vijay Bishnoi & Shree Chandrashekhar, as reported; 2026 INSC 1400) | Scheduled 7:00 PM IST |
 | 2026-12-27 | Wrong man charge-sheeted: J&K&L HC quashes 2016 Kanachak (Jammu) truck-motorcycle accident case against Shokat Ali after eyewitnesses named another driver; SSP Jammu to probe (Shokat Ali v. State) | HC – J&K and Ladakh High Court, Dec 2026 (Justice M.A. Chowdhary, as reported by LiveLaw, Kashmir Life) | Scheduled 7:00 PM IST |
 | 2026-12-26 | "Mental fatigue" no ground to violate liberty: MP HC (Gwalior) raps Sironj SDM for demanding solvency certificates instead of bail bonds (Ram Patidar @ Arpit & Ors v. SDM, Tahsil Sironj) | HC – MP High Court (Gwalior bench), Dec 2026, 2026 LiveLaw (MP) 499 (Justices G.S. Ahluwalia & Anuradha Shukla, as reported) | Scheduled 7:00 PM IST |
 | 2026-12-25 | CLAT-UG 2027: NLU Consortium tells Delhi HC it will not proceed with counselling amid final answer-key challenges; Patna HC plea on age tie-break; matter listed 7 Jan 2027 (challenge to CLAT-UG 2027 final answer key) | HC – Delhi High Court, 21 Dec 2026 (undertaking recorded, as reported; judge not confirmed) | Scheduled 7:00 PM IST |
