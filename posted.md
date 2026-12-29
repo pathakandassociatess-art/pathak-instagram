@@ -2,6 +2,7 @@
 
 | Date | Case | Citation | Status |
 |---|---|---|---|
+| 2026-12-29 | "Expression of protest": Kerala HC quashes 2018 riot-provocation case (S.153 IPC) against commentator Rahul Easwar over Sabarimala women-entry TV remark (Rahul Easwar v. State of Kerala) | HC – Kerala High Court, Dec 2026 (Justice P.V. Balakrishnan, as reported by LiveLaw, LawChakra) | Scheduled 7:00 PM IST |
 | 2026-12-28 | "Remains a mystery": P&H HC quashes Amritsar court's custody parole letting jailed MP Amritpal Singh attend Parliament's Winter Session (28–30 Dec); attending Parliament not an emergent ground; August rejection not addressed (State of Punjab v. Amritpal Singh) | HC – Punjab and Haryana High Court, 27 Dec 2026 (Justice Anoop Chitkara, as reported) | Scheduled 9:30 PM IST |
 | 2026-12-28 | Vantara: SC forms 9-member Special Commission of Inquiry led by Justice Jasti Chelameswar to probe animal acquisitions/welfare after 15 Sept 2025; earlier SIT matters not reopened (Karanartham Viramah Foundation v. Union of India) | SC, 18 Dec 2026 (Justices P.K. Mishra, Vijay Bishnoi & Shree Chandrashekhar, as reported; 2026 INSC 1400) | Scheduled 7:00 PM IST |
 | 2026-12-27 | Wrong man charge-sheeted: J&K&L HC quashes 2016 Kanachak (Jammu) truck-motorcycle accident case against Shokat Ali after eyewitnesses named another driver; SSP Jammu to probe (Shokat Ali v. State) | HC – J&K and Ladakh High Court, Dec 2026 (Justice M.A. Chowdhary, as reported by LiveLaw, Kashmir Life) | Scheduled 7:00 PM IST |
