@@ -2,6 +2,7 @@
 
 | Date | Case | Citation | Status |
 |---|---|---|---|
+| 2026-12-31 | Menstrual hygiene in schools: SC (Jaya Thakur v. Government of India) says lakhs of girls study in schools lacking bare minimum; DEOs to surprise-inspect where States report zero deficiencies; next hearing 31 Mar 2027 | SC, order dated 14 Dec 2026, 2026 INSC 1417 (Justices J.B. Pardiwala & R. Mahadevan, as reported) | Scheduled 7:00 PM IST |
 | 2026-12-30 | Rubel Sheikh custodial/"encounter" death (Nadia, WB): Calcutta HC Division Bench orders independent forensic team to examine post-mortem report; CCTV to be preserved; State to produce seizure list and video recordings; next date 4 Jan 2027 | HC – Calcutta High Court, 30 Dec 2026 (Justices Shampa Sarkar & Biswaroop Chowdhury, as reported by LiveLaw, Bar & Bench, Scroll) | Scheduled 7:00 PM IST |
 | 2026-12-29 | "Expression of protest": Kerala HC quashes 2018 riot-provocation case (S.153 IPC) against commentator Rahul Easwar over Sabarimala women-entry TV remark (Rahul Easwar v. State of Kerala) | HC – Kerala High Court, Dec 2026 (Justice P.V. Balakrishnan, as reported by LiveLaw, LawChakra) | Scheduled 7:00 PM IST |
 | 2026-12-28 | "Remains a mystery": P&H HC quashes Amritsar court's custody parole letting jailed MP Amritpal Singh attend Parliament's Winter Session (28–30 Dec); attending Parliament not an emergent ground; August rejection not addressed (State of Punjab v. Amritpal Singh) | HC – Punjab and Haryana High Court, 27 Dec 2026 (Justice Anoop Chitkara, as reported) | Scheduled 9:30 PM IST |
